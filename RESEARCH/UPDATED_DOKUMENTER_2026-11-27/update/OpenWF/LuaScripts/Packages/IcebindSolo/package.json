@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "name": "Icebind Solo",
+  "description": "The Icebind for 1 to 6 Tenno (opt-in). Ring a Cryobell starts its countdown once every squad member present has offered a Cryobell; the maximum stays 6, and the one-of-each-Warframe rule, voting, tie-break and countdown are stock. In the mission, complication scaling and the Squad Side Objectives (start requirement, Void Surge, Locked Crate, Signal Chain) use the real squad size through the game's own scaling flags instead of a fixed 6, and Cryothermia (Cryo Core) needs 10 s of total hold instead of 60 s (a full squad's per-player share). Opt-in member: the Cryobell pillars ask the server for the current offers each time the peak loads (so a new rotation shows right after the last Cryobell run). Seven exact-key script replacements for client 44.1.1.",
+  "members": {
+    "6a105ba484ac015b (Icebind Solo squad gate).lua_B": {
+      "label": "Ring a Cryobell: start with 1-6"
+    },
+    "630aa8b8cde88296 (Icebind Solo squad scaling).lua_B": {
+      "label": "Mission scaling: real squad size"
+    },
+    "6ada7a9b075edb74 (Icebind Solo void surge objective).lua_B": {
+      "label": "Side objective: Void Surge for real squad"
+    },
+    "e505b900b6f52758 (Icebind Solo locked crate objective).lua_B": {
+      "label": "Side objective: Locked Crate for real squad"
+    },
+    "c42a9e2d7883f08f (Icebind Solo signal chain objective).lua_B": {
+      "label": "Side objective: Signal Chain for real squad"
+    },
+    "9b02d5866394ef75 (Icebind Solo cryo core objective).lua_B": {
+      "label": "Side objective: Cryothermia 10 s hold, 1 % damage ramp"
+    },
+    "59bb8fd0ab33eadc (Icebind Solo Cryobell refresh).lua_B": {
+      "label": "Cryobells: refresh the offers each time the peak loads (untested, off by default)"
+    }
+  },
+  "settings": {
+    "format": "RENOVICE_SETTINGS_DECL_V1",
+    "build": "2026.10.28.09.54",
+    "groups": []
+  }
+}
